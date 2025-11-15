@@ -1,0 +1,3 @@
+Creo que la parte más complicada para mí fue el trabajar con eso del tiempo, pues hay que calcular la diferencia entre dos momentos,
+la entrada y la salida actual, y convertir eso a horas, no es algo que uno se sepa de memoria, es algo largo y tedioso puede ser,
+y validar que pasaron exactamente 8 horas tiene su truco al parecer
